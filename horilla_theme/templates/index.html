@@ -307,6 +307,7 @@
         {% block styles %}
             <!-- Page-specific styles (optional) -->
         {% endblock %}
+        <link rel="stylesheet" href="{% static 'css/liquid_glass.css' %}?v=1">
     </head>
 
     <body class="bg-[{{theme_obj.primary_50}}] font-[Inter,_sans-serif] overflow-hidden {% if request.session.theme == 'dark' %}dark{% endif %}">
